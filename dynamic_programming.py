@@ -18,4 +18,8 @@ class Solution:
         return self.memo[n]
 
 
+S = Solution()
+answer = S.fibonacci(100)
+print(answer)
+
 # T.C = O(n)
