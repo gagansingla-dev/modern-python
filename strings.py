@@ -1,12 +1,11 @@
-letters= "abcdefghij"
+print("Today is a good day to learn Python")
+print("Python is fun")
+print("Python's string are easy to use")
+print('We can even include "quotes" in strings')
+print("hello " + " world")
 
-length = len(letters)
+greeting = "Hello "
+name = input("Please enter your name = ")
 
-print(length)
-
-print(letters[-1:-11:-1])
-print(letters[10::-1])
-print(letters[::-1])
-
-
-# string types
+# if we want a spce we can add that too
+print(greeting + ' ' + name)
