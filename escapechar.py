@@ -1,22 +1,22 @@
-splitString = "This string has been\nsplit over\nseveral\n lines"
+splitString = "This string has been\nsplit over\nseveral lines"
 print(splitString)
 
-tabbedString = "1\t2\t3\t4\t5"
+tabbedString = "1\t2\t3\4"
+
 print(tabbedString)
 
-print('The pert shop owner said "No", no, \'e')
-print("The pet \"is great")
-
-print("""The pet shop owner said "No, no, no, \
-'e's uh, ... he resting". """)
+print('The pet shop owner said "No, no, \'e\'s uh, ....he\'s resting".')
 
 
-anotherSplitString = """This string has been \
+print("""The pet shop owner said "No, no, ...'e's".""")
+
+print(""""Test".""")
+
+anotherSplitString = """This string has \
+been \
 split
-over 
-   several lines"""
+over
+several lines"""
+
 
 print(anotherSplitString)
-
-print("C:\\Users\\tim\\notes.txt")
-print(r"C:\Users\tim\notes.txt")
