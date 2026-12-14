@@ -7,16 +7,29 @@ print(tabbedString)
 
 print('The pet shop owner said "No, no, \'e\'s uh, ....he\'s resting".')
 
+# print('My name
+#  is\
+#   Tom Smith')
 
-print("""The pet shop owner said "No, no, ...'e's".""")
+print("My name \
+is\
+ Gagan Singla")
+
+print("""The pet shop owner said "No,\
+ no, ...'e's".""")
 
 print(""""Test".""")
 
-anotherSplitString = """This string has \
-been \
+anotherSplitString = """This string has
+             been \
 split
 over
 several lines"""
 
 
 print(anotherSplitString)
+
+
+#print("C:\Users\tim\notes.txt")
+print("C:\\Users\\tim\\notes.txt")
+print(r"C:\Users\tim\notes.txt")
